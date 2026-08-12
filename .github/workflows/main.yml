@@ -1,0 +1,19 @@
+.github/workflows/daily.yml
+name: 每日钱币自动任务
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 0 * * *"
+      timezone: "Asia/Shanghai"
+
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: 测试自动运行
+        run: |
+          echo "洪盛钱币收藏 AI 系统启动成功"
+          echo "当前正在执行每日自动任务"
+          date
